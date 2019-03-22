@@ -1,1 +1,1 @@
-Welcome to the letsvote wiki!
+[Setup](https://github.com/anishanne/letsvote/wiki/Setup)

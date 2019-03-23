@@ -18,9 +18,6 @@ Here is how to organize them.<br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name: user<br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Type: VARCHAR<br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Length/Values: 200<br />
-```CREATE TABLE candidates (
-    user varchar(200)
-)```
 <br />
 * frontPageText <br />
    &nbsp;&nbsp;&nbsp;&nbsp;Number of Columns: 1<br />

@@ -25,5 +25,9 @@ Here is how to organize them.<br />
 To set up the databases, login into your MYSQL databas and run the following codes in the SQL tab.
 
 * To create the candidates table
-* To create the candidates table
-* To create the candidates table
+* To create the frontPageText table
+* To create the log table
+* To create the users table
+* To create the votes table
+* To create the vote_codes  table
+* To create the votingActive table

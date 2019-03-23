@@ -11,7 +11,7 @@ You're going to need 7 tables in your mySQL database.
 * vote_codes - Stores a list of valid voting codes
 *voingActive - Stores if voting is active or not.
 <br />
-Here is how to organize them.
+Here is how to organize them.<br />
 * Candidates<br />
    &nbsp;&nbsp;&nbsp;&nbsp;Number of Columns: 1<br />
    &nbsp;&nbsp;&nbsp;&nbsp;Column 1:<br />

@@ -1,7 +1,5 @@
 The system requires you to have a MySQL database. In [this file](https://github.com/anishanne/letsvote/blob/master/system/mysql_config.php), put your credentials in (for obvious reasons, you shouldn't be putting the root account in there.
 
-TODO: table setup
-
 You're going to need 7 tables in your mySQL database.
 * candidates - Stores the list of nominations
 * frontPageText - Stores the text to be displayed on the front page.
@@ -22,3 +20,10 @@ Here is how to organize them.<br />
 | votes | 4 | vote_code | VARCHAR(32) | candidate_one | VARCHAR(255) | candidate_two | VARCHAR(255) | candidate_three | VARCHAR(255) |
 | vote_codes | 3 | id | int(11) A_I: Checked | vote_code | VARCHAR(32) | valid | int(11) | None | None |
 | votingActive | 1 | text | VARCHAR(100) | None | None | None | None | None | None |
+
+
+To set up the databases, login into your MYSQL databas and run the following codes in the SQL tab.
+
+* To create the candidates table
+* To create the candidates table
+* To create the candidates table

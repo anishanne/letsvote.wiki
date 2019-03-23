@@ -12,6 +12,7 @@ You're going to need 7 tables in your mySQL database.
 *voingActive - Stores if voting is active or not.
 <br />
 Here is how to organize them.<br />
+
 * Candidates<br />
    &nbsp;&nbsp;&nbsp;&nbsp;Number of Columns: 1<br />
    &nbsp;&nbsp;&nbsp;&nbsp;Column 1:<br />
@@ -19,6 +20,7 @@ Here is how to organize them.<br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Type: VARCHAR<br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Length/Values: 200<br />
 <br />
+
 * frontPageText <br />
    &nbsp;&nbsp;&nbsp;&nbsp;Number of Columns: 1<br />
    &nbsp;&nbsp;&nbsp;&nbsp;Column 1:<br />
@@ -26,6 +28,7 @@ Here is how to organize them.<br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Type: VARCHAR<br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Length/Values: 100<br />
 <br />
+
 * log   <br />
    &nbsp;&nbsp;&nbsp;&nbsp;Number of Columns: 2<br />
    &nbsp;&nbsp;&nbsp;&nbsp;Column 1:<br />
@@ -38,6 +41,7 @@ Here is how to organize them.<br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Type: VARCHAR<br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Length/Values: 500<br />
 <br />
+
 * users<br />
    &nbsp;&nbsp;&nbsp;&nbsp;Number of Columns: 4<br />
    &nbsp;&nbsp;&nbsp;&nbsp;Column 1:<br />
@@ -61,6 +65,7 @@ Here is how to organize them.<br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Type: datetime<br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Length/Values: None<br />
 <br />
+
 * votes<br />
    &nbsp;&nbsp;&nbsp;&nbsp;Number of Columns: 4<br />
    &nbsp;&nbsp;&nbsp;&nbsp;Column 1:<br />
@@ -83,6 +88,7 @@ Here is how to organize them.<br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Type: VARCHAR<br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Length/Values: 255<br />
 <br />
+
 * vote_codes 
    &nbsp;&nbsp;&nbsp;&nbsp;Number of Columns: 3<br />
    &nbsp;&nbsp;&nbsp;&nbsp;Column 1:<br />
@@ -100,6 +106,7 @@ Here is how to organize them.<br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Type: int<br />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Length/Values: 11<br />
 <br />
+
 * votingActive<br />
    &nbsp;&nbsp;&nbsp;&nbsp;Number of Columns: 1<br />
    &nbsp;&nbsp;&nbsp;&nbsp;Column 1:<br />

@@ -22,12 +22,55 @@ Here is how to organize them.<br />
 | votingActive | 1 | text | VARCHAR(100) | None | None | None | None | None | None |
 
 
-To set up the databases, login into your MYSQL databas and run the following codes in the SQL tab.
-
-* To create the candidates table
-* To create the frontPageText table
-* To create the log table
-* To create the users table
-* To create the votes table
-* To create the vote_codes  table
-* To create the votingActive table
+To set up the databases, login into your MYSQL databas and run the following codes in the SQL tab.<br />
+<br />
+* To create the candidates table<br />
+```php
+CREATE TABLE candidates (
+    user VARCHAR(200) NOT NULL
+);
+```
+* To create the frontPageText table<br />
+```php
+CREATE TABLE frontPageText (
+    text VARCHAR(100) NOT NULL
+);
+```
+* To create the log table<br />
+```php
+CREATE TABLE log (
+    user VARCHAR(100) NOT NULL,
+    action VARCHAR(500) NOT NULL
+);
+```
+* To create the users table<br />
+```php
+CREATE TABLE users (
+    id INT NOT NULL PRIMARY KEY AUTO_INCREMENT,
+    username VARCHAR(50) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL
+);
+```
+* To create the votes table<br />
+```php
+CREATE TABLE votes (
+    vote_code VARCHAR(32) NOT NULL,
+    candidate_one VARCHAR(255) NOT NULL,
+    candidate_two VARCHAR(255) NOT NULL,
+    candidate_three VARCHAR(255) NOT NULL
+);
+```
+* To create the vote_codes table<br />
+```php
+CREATE TABLE vote_codes (
+    id INT NOT NULL PRIMARY KEY AUTO_INCREMENT,
+    vote_code VARCHAR(32) NOT NULL,
+    valid int(11) NOT NULL
+);
+```
+* To create the votingActive table<br />
+```php
+CREATE TABLE votingActive(
+    text VARCHAR(100) NOT NULL
+);
+```

@@ -9,107 +9,16 @@ You're going to need 7 tables in your mySQL database.
 * users - Stores a list of admin usernames and hashed passwords.
 * votes - Stores all the votes.
 * vote_codes - Stores a list of valid voting codes
-*voingActive - Stores if voting is active or not.
+* voingActive - Stores if voting is active or not.
 <br />
 Here is how to organize them.<br />
 
-* Candidates<br />
-   &nbsp;&nbsp;&nbsp;&nbsp;Number of Columns: 1<br />
-   &nbsp;&nbsp;&nbsp;&nbsp;Column 1:<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name: user<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Type: VARCHAR<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Length/Values: 200<br />
-<br />
-
-* frontPageText <br />
-   &nbsp;&nbsp;&nbsp;&nbsp;Number of Columns: 1<br />
-   &nbsp;&nbsp;&nbsp;&nbsp;Column 1:<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name: text<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Type: VARCHAR<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Length/Values: 100<br />
-<br />
-
-* log   <br />
-   &nbsp;&nbsp;&nbsp;&nbsp;Number of Columns: 2<br />
-   &nbsp;&nbsp;&nbsp;&nbsp;Column 1:<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name: user<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Type: VARCHAR<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Length/Values: 100<br />
-<br />
-   &nbsp;&nbsp;&nbsp;&nbsp;Column 2:<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name: action<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Type: VARCHAR<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Length/Values: 500<br />
-<br />
-
-* users<br />
-   &nbsp;&nbsp;&nbsp;&nbsp;Number of Columns: 4<br />
-   &nbsp;&nbsp;&nbsp;&nbsp;Column 1:<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name: id<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Type: int<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Length/Values: 11<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A_I: Checked<br />
-<br />
-   &nbsp;&nbsp;&nbsp;&nbsp;Column 2:<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name: username<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Type: VARCHAR<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Length/Values: 50<br />
-<br />
-   &nbsp;&nbsp;&nbsp;&nbsp;Column 3:<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name: password<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Type: VARCHAR<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Length/Values: 255<br />
-<br />
-   &nbsp;&nbsp;&nbsp;&nbsp;Column 4:<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name: created_at<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Type: datetime<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Length/Values: None<br />
-<br />
-
-* votes<br />
-   &nbsp;&nbsp;&nbsp;&nbsp;Number of Columns: 4<br />
-   &nbsp;&nbsp;&nbsp;&nbsp;Column 1:<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name: vote_code<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Type: VARCHAR<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Length/Values: 32<br />
-<br />
-   &nbsp;&nbsp;&nbsp;&nbsp;Column 2:<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name: candidate_one<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Type: VARCHAR<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Length/Values: 255<br />
-<br />
-   &nbsp;&nbsp;&nbsp;&nbsp;Column 3:<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name: candidate_two<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Type: VARCHAR<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Length/Values: 255<br />
-<br />
-   &nbsp;&nbsp;&nbsp;&nbsp;Column 4:<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name: candidate_3<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Type: VARCHAR<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Length/Values: 255<br />
-<br />
-
-* vote_codes 
-   &nbsp;&nbsp;&nbsp;&nbsp;Number of Columns: 3<br />
-   &nbsp;&nbsp;&nbsp;&nbsp;Column 1:<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name: id<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Type: int<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Length/Values: 11<br />
-<br />
-   &nbsp;&nbsp;&nbsp;&nbsp;Column 2:<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name: vote_code<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Type: VARCHAR<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Length/Values: 32<br />
-
-   &nbsp;&nbsp;&nbsp;&nbsp;Column 3:<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name: valid<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Type: int<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Length/Values: 11<br />
-<br />
-
-* votingActive<br />
-   &nbsp;&nbsp;&nbsp;&nbsp;Number of Columns: 1<br />
-   &nbsp;&nbsp;&nbsp;&nbsp;Column 1:<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name: text<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Type: VARCHAR<br />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Length/Values: 100<br />
+| Table Name | Number Of Columns| Name of Column 1 | Column 1 Type | Column 1 Length | Name of Column 2 | Column 2 Type |Column 2 Length | Name of Column 3 | Column 3 Type | Column 3 Length | Name of Column 4 | Column 4 Type | Column 4 Length | 
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| candidates | 1 | user | VARCHAR | 200 | None | None | None | None | None | None | None | None | None |
+| frontPageText | 1 | text | VARCHAR | 100 | None | None | None | None | None | None | None | None | None |
+| log | 2 | user | VARCHAR | 100 | action | VARCHAR | 500 | None | None | None | None | None | None |
+| users | 4 | id | int A_I: Checked | 11 | username | VARCHAR | 50 | password | VARCHAR | 255 | created_at | datetime  | None |
+| votes | 4 | vote_code | VARCHAR | 32 | candidate_one | VARCHAR | 255 | candidate_two | VARCHAR | 255 | candidate_three | VARCHAR | 255|
+| vote_codes | 3 | id | int A_I: Checked | 11 | vote_code | VARCHAR | 32 | valid | int| 11 | None | None | None |
+| votingActive | 1 | text | VARCHAR | 100 | None | None | None | None | None | None | None | None | None |

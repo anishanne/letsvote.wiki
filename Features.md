@@ -1,5 +1,5 @@
 #### Admin Features
-* **Built in STV counter. More information can be found on the [STV page in the wiki](https://github.com/anishanne/letsvote/wiki/Single-Transferable-Voting)  NEW! - Still in Beta**
+* Built in STV counter. More information can be found on the [STV page in the wiki](https://github.com/anishanne/letsvote/wiki/Single-Transferable-Voting) 
 * Generate Codes - Generates a code for you.
 * Delete Codes - Deletes a code for you.
 * Reset Code - Resets a code to be used again.

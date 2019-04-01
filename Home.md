@@ -20,3 +20,8 @@ A: You can find all the features on the [Features](https://github.com/anishanne/
 > Q: Where can I find out what the difference is between all the STV methods?
 
 A: You can find out the difference on the [STV](https://github.com/anishanne/letsvote/wiki/Single-Transferable-Voting) page. 
+<br />
+<br />
+> Q: How do I cahnge the backgroun image?
+
+A: You can change the background image by changing the `background.jpeg` file on your website.

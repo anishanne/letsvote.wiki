@@ -1,4 +1,5 @@
 #### Admin Features
+* Change Admin Page Text - et's you change the text on the results page telling the election results.
 * Built in STV counter. More information can be found on the [STV page in the wiki](https://github.com/anishanne/letsvote/wiki/Single-Transferable-Voting) 
 * Generate Codes - Generates a code for you.
 * Delete Codes - Deletes a code for you.

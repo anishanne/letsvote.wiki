@@ -2,7 +2,8 @@ The system requires you to have a MySQL database. In [this file](https://github.
 
 You're going to need 7 tables in your mySQL database.
 * candidates - Stores the list of nominations
-* frontPageText - Stores the text to be displayed on the front page.
+* frontPageText - Stores the text to be displayed on the fron
+* resultsPageText - Stores the text to be displayed on the front page.
 * log - Logs everything done by admins.
 * users - Stores a list of admin usernames and hashed passwords.
 * votes - Stores all the votes.
@@ -15,6 +16,7 @@ Here is how to organize them.<br />
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | candidates | 1 | user | VARCHAR(200) | None | None | None | None | None | None |
 | frontPageText | 1 | text | VARCHAR(100) | None | None | None | None | None | None |
+| resultsPageText | 1 | text | VARCHAR(100) | None | None | None | None | None | None |
 | log | 2 | user | VARCHAR(100) | action | VARCHAR(500) | None | None | None | None |
 | users | 4 | id | int(11) A_I: Checked | username | VARCHAR(50) | password | VARCHAR(255) | created_at | datetime|
 | votes | 4 | vote_code | VARCHAR(32) | candidate_one | VARCHAR(255) | candidate_two | VARCHAR(255) | candidate_three | VARCHAR(255) |
@@ -33,6 +35,12 @@ CREATE TABLE candidates (
 * To create the frontPageText table<br />
 ```php
 CREATE TABLE frontPageText (
+    text VARCHAR(100) NOT NULL
+);
+```
+* To create the resultsPageText table<br />
+```php
+CREATE TABLE resultsPageText (
     text VARCHAR(100) NOT NULL
 );
 ```
